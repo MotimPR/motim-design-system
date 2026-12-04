@@ -2,8 +2,12 @@
 
 ## v1.3.0 (04/12/2026)
 
+Deck de cases no design system.
+
 - Cor **lilas-faixa** (`#f3e8ff`): fundo das faixas de destaque do deck de cases (O QUE MUDOU e VEÍCULOS), com filete roxo-motim à esquerda. Já estava na v2 do deck de fintech, aprovada pelo Felipe, e vira token por decisão dele em 04/12/2026, para o deck ficar todo dentro do design system.
 - Duas regras novas na checagem de contraste: tinta sobre lilas-faixa (16,2:1) e roxo-motim sobre lilas-faixa (5,0:1).
+- Grupo de texto **Deck**, em pt, com 17 estilos para os slides do deck de cases (`deck-capa`, `deck-subtitulo-capa`, `deck-data-capa`, `deck-impacto`, `deck-impacto-apoio`, `deck-numero-destaque`, `deck-numero-mural`, `deck-titulo`, `deck-numero`, `deck-editorial`, `deck-nome-cliente`, `deck-nome-mural`, `deck-destaque`, `deck-faixa`, `deck-legenda-destaque`, `deck-rotulo` e `deck-texto`). Mínimo de 9pt.
+- Seção nova **deck** no `tokens.json`: tamanho do slide, grade, layouts e os 12 componentes do deck de cases com posição, tamanho, estilo, cor e limite de texto, em polegadas, medidos na v2 do deck de fintech. Sai em `dist/tokens.js` como `tokens.deck`, com os tipos em `dist/tokens.d.ts`. Decisão do Felipe em 04/12/2026.
 
 ## v1.2.0 (25/11/2026)
 

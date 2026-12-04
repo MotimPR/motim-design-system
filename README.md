@@ -65,7 +65,11 @@ Degradê da marca: `--degrade-marca`, de `--roxo-motim` a `--rosa-canto`.
 
 ## Tipografia
 
-Lato, uma família só. Classes: `.display` e `.titulo` (Lato Black), `.subtitulo` (Lato Light), `.rotulo` (caixa alta), `.corpo`, `.corpo-forte` e `.legenda`.
+Lato, uma família só. Classes: `.display` e `.titulo` (Lato Black), `.subtitulo` (Lato Light), `.rotulo` (caixa alta), `.corpo`, `.corpo-forte` e `.legenda`. O grupo **Site** (`.site-*`, em px) é a escala do motim.cc. O grupo **Deck** (`.deck-*`, em pt) é a escala dos slides do deck de cases no Google Slides, com mínimo de 9pt.
+
+## Deck de cases
+
+O `tokens.json` guarda, em `deck`, as medidas do deck de cases da MOTIM no Google Slides (base: a v2 do deck de fintech), em polegadas: o tamanho do slide, a grade (margens, título, faixas, número de página), os layouts do tema e os 12 componentes (capa, frase de impacto, título, editorial, faixa lilás, big numbers, divisória, slide de case, método, mural de logos, escala de posicionamento e contato), cada elemento com posição, tamanho, estilo de texto, cor e limite de texto. Sai no `dist/tokens.js` como `tokens.deck` (não entra no CSS). O processo de montagem está no vault, em `1. Revenue/Cases MOTIM/Playbook MOTIM de deck de cases.md`, e a skill `deck-de-cases-motim` confere o deck contra estes tokens.
 
 ## Regras
 

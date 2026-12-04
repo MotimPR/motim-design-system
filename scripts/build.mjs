@@ -14,6 +14,8 @@ const familias = tokens.type.families;
 const estilos = tokens.type.groups.flatMap((g) => g.styles.map((s) => ({ ...s, family: g.family })));
 const espacos = tokens.spacing.tokens;
 const raios = tokens.radius.tokens;
+// Deck de cases no Google Slides: medidas em polegadas, só para JS e TS (não entram no CSS).
+const deck = tokens.deck;
 
 // Fontes: os arquivos WOFF2 ficam em fontes/ e são servidos pelo próprio site (sem depender do Google Fonts).
 const fontes = tokens.type.fonts ?? [];
@@ -64,6 +66,7 @@ function js() {
     espacos: Object.fromEntries(espacos.map((e) => [e.name, e.value])),
     raios: Object.fromEntries(raios.map((r) => [r.name, r.value])),
     degradeMarca: "linear-gradient(90deg, #8a0bfc, #ff00fb)",
+    ...(deck ? { deck } : {}),
   };
   return `// ${aviso}\nexport const tokens = ${JSON.stringify(obj, null, 2)};\nexport default tokens;\n`;
 }
@@ -75,6 +78,9 @@ export type Cor = ${nomes(cores)};
 export type EstiloTexto = ${nomes(estilos)};
 export type Espaco = ${nomes(espacos)};
 export type Raio = ${nomes(raios)};
+export interface ElementoDeck { name: string; x?: number; y?: number; w?: number; h?: number; estilo?: string; cor?: string; limite?: string; usage?: string }
+export interface ComponenteDeck { name: string; layout?: string; usage?: string; elements: ElementoDeck[] }
+export interface Deck { unit: "in"; usage: string; slide: { width: number; height: number; emuPorPolegada: number; fonteMinima: string }; grid: { name: string; value: number | number[]; usage: string }[]; layouts: { name: string; usage: string }[]; components: ComponenteDeck[] }
 export interface EstiloTextoValor { fontFamily: string; fontSize: string; lineHeight: string; fontWeight: number; letterSpacing?: string }
 export declare const tokens: {
   nome: string;
@@ -85,6 +91,7 @@ export declare const tokens: {
   espacos: Record<Espaco, string>;
   raios: Record<Raio, string>;
   degradeMarca: string;
+  deck: Deck;
 };
 export default tokens;
 `;

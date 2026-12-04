@@ -12,7 +12,8 @@ export const tokens = {
     "cinza-texto": "#999999",
     "cinza-claro": "#b7b7b7",
     "cinza-legenda": "#6b6b6b",
-    "grafite": "#2a2a2a"
+    "grafite": "#2a2a2a",
+    "lilas-faixa": "#f3e8ff"
   },
   "fontes": {
     "lato": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif"

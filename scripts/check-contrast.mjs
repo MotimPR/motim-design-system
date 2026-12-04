@@ -27,6 +27,8 @@ const regras = [
   ["cinza-legenda", "branco", "pequeno"],
   ["branco", "grafite", "pequeno"],
   ["grafite", "branco", "pequeno"],
+  ["tinta", "lilas-faixa", "pequeno"],
+  ["roxo-motim", "lilas-faixa", "pequeno"],
   ["tinta", "rosa-canto", "pequeno"],
   ["tinta", "detalhe-verde", "pequeno"],
   ["rosa-canto", "branco", "grande"],

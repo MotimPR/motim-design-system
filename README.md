@@ -59,6 +59,7 @@ Fonte (Lato): desde a v1.2.0, os arquivos WOFF2 vêm no pacote, em `fontes/`, e 
 | `--cinza-texto` | `#999999` | Texto de apoio só a partir de 24px (2,9:1, use com parcimônia) |
 | `--cinza-claro` | `#b7b7b7` | Linhas e contornos; nunca texto |
 | `--cinza-legenda` | `#6b6b6b` | Legendas e rodapés pequenos |
+| `--lilas-faixa` | `#f3e8ff` | Fundo de faixa de destaque em slide, com filete roxo; texto tinta ou roxo-motim |
 
 Degradê da marca: `--degrade-marca`, de `--roxo-motim` a `--rosa-canto`.
 

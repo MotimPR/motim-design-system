@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.3.0 (04/12/2026)
+
+- Cor **lilas-faixa** (`#f3e8ff`): fundo das faixas de destaque do deck de cases (O QUE MUDOU e VEÍCULOS), com filete roxo-motim à esquerda. Já estava na v2 do deck de fintech, aprovada pelo Felipe, e vira token por decisão dele em 04/12/2026, para o deck ficar todo dentro do design system.
+- Duas regras novas na checagem de contraste: tinta sobre lilas-faixa (16,2:1) e roxo-motim sobre lilas-faixa (5,0:1).
+
 ## v1.2.0 (25/11/2026)
 
 - **Fonte Lato no próprio pacote**, em `fontes/` (WOFF2, subconjunto latino, pesos 300, 400, 700 e 900, licença OFL em `fontes/OFL.txt`). O `dist/tokens.css` passa a trazer as regras `@font-face`, e quem consome não precisa mais do Google Fonts. Motivo: velocidade do site novo, em que a folha do Google Fonts atrasava a primeira exibição em cerca de 0,85 s no celular (Lighthouse de 25/11/2026). Decisão do Felipe em 25/11/2026 (prioridade máxima para SEO e GEO no site).

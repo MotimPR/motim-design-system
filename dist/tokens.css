@@ -17,6 +17,7 @@
   --cinza-claro: #b7b7b7;
   --cinza-legenda: #6b6b6b;
   --grafite: #2a2a2a;
+  --lilas-faixa: #f3e8ff;
   --fonte-lato: Lato, "Lato Reserva", "Helvetica Neue", Arial, sans-serif;
   --espaco-1: 4px;
   --espaco-2: 8px;
@@ -47,3 +48,20 @@
 .site-pequeno { font-family: var(--fonte-lato); font-size: 16px; line-height: 24px; font-weight: 400; }
 .site-numero { font-family: var(--fonte-lato); font-size: 128px; line-height: 128px; font-weight: 800; }
 .site-numero-case { font-family: var(--fonte-lato); font-size: 56px; line-height: 56px; font-weight: 700; }
+.deck-capa { font-family: var(--fonte-lato); font-size: 48pt; line-height: 54pt; font-weight: 300; }
+.deck-subtitulo-capa { font-family: var(--fonte-lato); font-size: 18pt; line-height: 22pt; font-weight: 300; }
+.deck-data-capa { font-family: var(--fonte-lato); font-size: 12pt; line-height: 15pt; font-weight: 300; }
+.deck-impacto { font-family: var(--fonte-lato); font-size: 60pt; line-height: 66pt; font-weight: 700; }
+.deck-impacto-apoio { font-family: var(--fonte-lato); font-size: 29pt; line-height: 35pt; font-weight: 300; }
+.deck-numero-destaque { font-family: var(--fonte-lato); font-size: 32pt; line-height: 36pt; font-weight: 700; }
+.deck-numero-mural { font-family: var(--fonte-lato); font-size: 26pt; line-height: 30pt; font-weight: 900; }
+.deck-titulo { font-family: var(--fonte-lato); font-size: 24pt; line-height: 29pt; font-weight: 300; }
+.deck-numero { font-family: var(--fonte-lato); font-size: 22pt; line-height: 26pt; font-weight: 700; }
+.deck-editorial { font-family: var(--fonte-lato); font-size: 17pt; line-height: 21pt; font-weight: 300; }
+.deck-nome-cliente { font-family: var(--fonte-lato); font-size: 17pt; line-height: 20pt; font-weight: 900; }
+.deck-nome-mural { font-family: var(--fonte-lato); font-size: 14pt; line-height: 17pt; font-weight: 900; }
+.deck-destaque { font-family: var(--fonte-lato); font-size: 12pt; line-height: 15pt; font-weight: 700; }
+.deck-faixa { font-family: var(--fonte-lato); font-size: 10pt; line-height: 13pt; font-weight: 700; }
+.deck-legenda-destaque { font-family: var(--fonte-lato); font-size: 10pt; line-height: 13pt; font-weight: 400; }
+.deck-rotulo { font-family: var(--fonte-lato); font-size: 9pt; line-height: 11pt; font-weight: 700; letter-spacing: 0em; text-transform: uppercase; }
+.deck-texto { font-family: var(--fonte-lato); font-size: 9pt; line-height: 12pt; font-weight: 400; }

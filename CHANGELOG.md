@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.4.0 (13/12/2026)
+
+Padrão novo do slide de case do deck de cases, a partir do slide da Conta Simples ajustado pelo Gaba na v2 do deck de fintech (comentários de 11/12 e 13/12/2026).
+
+- Estilo novo **deck-legenda-numero** (11pt, 400, entrelinha 14pt), cor tinta: legenda ao lado do número nos três cards do slide de case. Antes a legenda usava `deck-texto` (9pt) em cinza-legenda.
+- Componente **legenda-numero** do slide de case: caixa mais larga, de x 7,48 w 1,95 para x 6,96 w 2,47; limite de 30 caracteres por linha e 4 linhas.
+- Componente **estrategia** ganha, no `usage`, a regra do parágrafo: recuo pendurado de 4,5pt e 10pt de espaço depois de cada item.
+- Já aplicado na v2 do deck de fintech e nas 8 cópias por setor. Processo no vault: `1. Revenue/Cases MOTIM/Playbook MOTIM de deck de cases.md`, v1.7.
+
 ## v1.3.0 (04/12/2026)
 
 Deck de cases no design system.

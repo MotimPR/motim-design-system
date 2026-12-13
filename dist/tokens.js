@@ -240,6 +240,12 @@ export const tokens = {
       "lineHeight": "13pt",
       "fontWeight": 700
     },
+    "deck-legenda-numero": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "11pt",
+      "lineHeight": "14pt",
+      "fontWeight": 400
+    },
     "deck-legenda-destaque": {
       "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
       "fontSize": "10pt",
@@ -646,7 +652,8 @@ export const tokens = {
             "h": 1.15,
             "estilo": "› em deck-rotulo + deck-texto",
             "cor": "› roxo-motim; texto cinza-legenda",
-            "limite": "3 itens de até 2 linhas"
+            "limite": "3 itens de até 2 linhas",
+            "usage": "parágrafo com recuo pendurado: início 4,5pt e primeira linha -4,5pt, para a segunda linha alinhar com o texto; 10pt de espaço depois de cada item"
           },
           {
             "name": "card-numero",
@@ -669,13 +676,13 @@ export const tokens = {
           },
           {
             "name": "legenda-numero",
-            "x": 7.48,
+            "x": 6.96,
             "y": 1.45,
-            "w": 1.95,
+            "w": 2.47,
             "h": 0.84,
-            "estilo": "deck-texto",
-            "cor": "cinza-legenda",
-            "limite": "32 caracteres por linha, 5 linhas"
+            "estilo": "deck-legenda-numero",
+            "cor": "tinta",
+            "limite": "30 caracteres por linha, 4 linhas"
           },
           {
             "name": "faixa-veiculos",

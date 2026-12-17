@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5.2 (17/12/2026)
+
+Os números de exemplo dos grupos Site e Deck vinham de cases reais. Passam a ser valores inventados, no mesmo formato e dentro dos mesmos limites de caracteres. Os tokens não mudam.
+
 ## v1.5.1 (17/12/2026)
 
 O repositório é público: saem os nomes de cliente e o nome do CEO dos exemplos e das notas de uso. Os tokens não mudam.

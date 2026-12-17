@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.5.1 (17/12/2026)
+
+O repositório é público: saem os nomes de cliente e o nome do CEO dos exemplos e das notas de uso. Os tokens não mudam.
+
+- Exemplos com nome de cliente trocados por "Marca Exemplo": `site-pequeno`, `deck-titulo`, `deck-nome-cliente` e `deck-nome-mural`.
+- A nota de uso de `deck-legenda-numero` e a entrada da v1.4.0 deixam de citar o cliente e o CEO pelo nome.
+- O histórico do git continua com o texto antigo.
+
 ## v1.5.0 (17/12/2026)
 
 Grupo de texto do relatório em PDF do painel de Presença em IA, que o cliente recebe junto do relatório mensal de PR (MOT-429). Decisão do Felipe em 17/12/2026: o relatório usa o design system, com escala própria para A4.
@@ -11,7 +19,7 @@ Grupo de texto do relatório em PDF do painel de Presença em IA, que o cliente 
 
 ## v1.4.0 (13/12/2026)
 
-Padrão novo do slide de case do deck de cases, a partir do slide da Conta Simples ajustado pelo Gaba na v2 do deck de fintech (comentários de 11/12 e 13/12/2026).
+Padrão novo do slide de case do deck de cases, a partir de um slide de case ajustado pelo CEO da MOTIM na v2 do deck de fintech (comentários de 11/12 e 13/12/2026).
 
 - Estilo novo **deck-legenda-numero** (11pt, 400, entrelinha 14pt), cor tinta: legenda ao lado do número nos três cards do slide de case. Antes a legenda usava `deck-texto` (9pt) em cinza-legenda.
 - Componente **legenda-numero** do slide de case: caixa mais larga, de x 7,48 w 1,95 para x 6,96 w 2,47; limite de 30 caracteres por linha e 4 linhas.

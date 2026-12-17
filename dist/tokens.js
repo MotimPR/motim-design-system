@@ -264,6 +264,79 @@ export const tokens = {
       "fontSize": "9pt",
       "lineHeight": "12pt",
       "fontWeight": 400
+    },
+    "relatorio-capa": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "32pt",
+      "lineHeight": "38pt",
+      "fontWeight": 900
+    },
+    "relatorio-subtitulo-capa": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "16pt",
+      "lineHeight": "21pt",
+      "fontWeight": 300
+    },
+    "relatorio-data-capa": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "12pt",
+      "lineHeight": "15pt",
+      "fontWeight": 300
+    },
+    "relatorio-titulo": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "20pt",
+      "lineHeight": "25pt",
+      "fontWeight": 900
+    },
+    "relatorio-subtitulo": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "13pt",
+      "lineHeight": "18pt",
+      "fontWeight": 300
+    },
+    "relatorio-numero-destaque": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "36pt",
+      "lineHeight": "40pt",
+      "fontWeight": 900
+    },
+    "relatorio-numero": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "16pt",
+      "lineHeight": "20pt",
+      "fontWeight": 700
+    },
+    "relatorio-rotulo": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "9pt",
+      "lineHeight": "12pt",
+      "fontWeight": 900,
+      "letterSpacing": "0.08em"
+    },
+    "relatorio-corpo": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "12pt",
+      "lineHeight": "17pt",
+      "fontWeight": 400
+    },
+    "relatorio-corpo-forte": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "12pt",
+      "lineHeight": "17pt",
+      "fontWeight": 700
+    },
+    "relatorio-tabela": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "10pt",
+      "lineHeight": "13pt",
+      "fontWeight": 400
+    },
+    "relatorio-legenda": {
+      "fontFamily": "Lato, \"Lato Reserva\", \"Helvetica Neue\", Arial, sans-serif",
+      "fontSize": "9pt",
+      "lineHeight": "12pt",
+      "fontWeight": 400
     }
   },
   "espacos": {

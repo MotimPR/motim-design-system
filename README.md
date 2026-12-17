@@ -65,7 +65,7 @@ Degradê da marca: `--degrade-marca`, de `--roxo-motim` a `--rosa-canto`.
 
 ## Tipografia
 
-Lato, uma família só. Classes: `.display` e `.titulo` (Lato Black), `.subtitulo` (Lato Light), `.rotulo` (caixa alta), `.corpo`, `.corpo-forte` e `.legenda`. O grupo **Site** (`.site-*`, em px) é a escala do motim.cc. O grupo **Deck** (`.deck-*`, em pt) é a escala dos slides do deck de cases no Google Slides, com mínimo de 9pt.
+Lato, uma família só. Classes: `.display` e `.titulo` (Lato Black), `.subtitulo` (Lato Light), `.rotulo` (caixa alta), `.corpo`, `.corpo-forte` e `.legenda`. O grupo **Site** (`.site-*`, em px) é a escala do motim.cc. O grupo **Deck** (`.deck-*`, em pt) é a escala dos slides do deck de cases no Google Slides, com mínimo de 9pt. O grupo **Relatório** (`.relatorio-*`, em pt) é a escala do relatório em PDF (A4) do painel de Presença em IA do `motim-saas`, com texto corrido em 12pt e mínimo de 9pt.
 
 ## Deck de cases
 

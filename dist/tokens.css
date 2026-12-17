@@ -66,3 +66,15 @@
 .deck-legenda-destaque { font-family: var(--fonte-lato); font-size: 10pt; line-height: 13pt; font-weight: 400; }
 .deck-rotulo { font-family: var(--fonte-lato); font-size: 9pt; line-height: 11pt; font-weight: 700; letter-spacing: 0em; text-transform: uppercase; }
 .deck-texto { font-family: var(--fonte-lato); font-size: 9pt; line-height: 12pt; font-weight: 400; }
+.relatorio-capa { font-family: var(--fonte-lato); font-size: 32pt; line-height: 38pt; font-weight: 900; }
+.relatorio-subtitulo-capa { font-family: var(--fonte-lato); font-size: 16pt; line-height: 21pt; font-weight: 300; }
+.relatorio-data-capa { font-family: var(--fonte-lato); font-size: 12pt; line-height: 15pt; font-weight: 300; }
+.relatorio-titulo { font-family: var(--fonte-lato); font-size: 20pt; line-height: 25pt; font-weight: 900; }
+.relatorio-subtitulo { font-family: var(--fonte-lato); font-size: 13pt; line-height: 18pt; font-weight: 300; }
+.relatorio-numero-destaque { font-family: var(--fonte-lato); font-size: 36pt; line-height: 40pt; font-weight: 900; }
+.relatorio-numero { font-family: var(--fonte-lato); font-size: 16pt; line-height: 20pt; font-weight: 700; }
+.relatorio-rotulo { font-family: var(--fonte-lato); font-size: 9pt; line-height: 12pt; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; }
+.relatorio-corpo { font-family: var(--fonte-lato); font-size: 12pt; line-height: 17pt; font-weight: 400; }
+.relatorio-corpo-forte { font-family: var(--fonte-lato); font-size: 12pt; line-height: 17pt; font-weight: 700; }
+.relatorio-tabela { font-family: var(--fonte-lato); font-size: 10pt; line-height: 13pt; font-weight: 400; }
+.relatorio-legenda { font-family: var(--fonte-lato); font-size: 9pt; line-height: 12pt; font-weight: 400; }

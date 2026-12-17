@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.5.0 (17/12/2026)
+
+Grupo de texto do relatório em PDF do painel de Presença em IA, que o cliente recebe junto do relatório mensal de PR (MOT-429). Decisão do Felipe em 17/12/2026: o relatório usa o design system, com escala própria para A4.
+
+- Grupo de texto **Relatório**, em pt, com 12 estilos: `relatorio-capa`, `relatorio-subtitulo-capa`, `relatorio-data-capa`, `relatorio-titulo`, `relatorio-subtitulo`, `relatorio-numero-destaque`, `relatorio-numero`, `relatorio-rotulo`, `relatorio-corpo`, `relatorio-corpo-forte`, `relatorio-tabela` e `relatorio-legenda`.
+- O texto corrido fica em 12pt, o tamanho que o checklist do relatório mensal de PR pede. Tabela e gráfico usam 10pt, e nota de método, eixo e rodapé usam 9pt, o mesmo mínimo do deck.
+- Nenhuma cor nova e nenhuma regra nova de contraste: o relatório usa tinta, roxo-motim e cinza-legenda sobre branco, que já passam na checagem.
+- As medidas da página (A4 e margens) ficam na folha de impressão do app por enquanto, porque o `@page` não lê variável CSS.
+
 ## v1.4.0 (13/12/2026)
 
 Padrão novo do slide de case do deck de cases, a partir do slide da Conta Simples ajustado pelo Gaba na v2 do deck de fintech (comentários de 11/12 e 13/12/2026).
